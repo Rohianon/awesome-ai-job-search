@@ -37,6 +37,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [Enhancv](https://enhancv.com/) - AI-powered resume builder focusing on showcasing achievements and impact.
 - [JobEmerge](https://www.jobemerge.work) - AI career workspace with a free tier for resume building, job-fit analysis, text-based interview practice, and application tracking.
 - [Folium](https://foliumcv.com/) - Free resume builder in 23 languages with PDF and Word download without an account, and AI tailoring to a job posting with a free account.
+- [CareerBldr](https://careerbldr.com) - AI resume builder that tailors your resume to a job post, checks ATS fit and writes matching cover letters.
 
 ## ATS Optimization
 
