@@ -36,6 +36,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [Novoresume](https://novoresume.com/) - Resume builder with content optimizer and built-in ATS checker.
 - [Enhancv](https://enhancv.com/) - AI-powered resume builder focusing on showcasing achievements and impact.
 - [JobEmerge](https://www.jobemerge.work) - AI career workspace with a free tier for resume building, job-fit analysis, text-based interview practice, and application tracking.
+- [SmartJobTools](https://smartjobtools.blogspot.com/) - Free resume builder, ATS resume analyzer and AI cover letter generator with no sign-up, including an Arabic right-to-left resume mode.
 - [Folium](https://foliumcv.com/) - Free resume builder in 23 languages with PDF and Word download without an account, and AI tailoring to a job posting with a free account.
 
 ## ATS Optimization
