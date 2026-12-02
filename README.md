@@ -77,6 +77,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [BuiltIn](https://builtin.com/) - Tech job board with company culture profiles for major US tech hubs.
 - [HeyRole](https://heyrole.ai/) - Remote job board with location and role filters, an AI job-search assistant, and links to original postings.
 - [Jobs by FoundRole](https://www.foundrole.com/ai-search-mcp) - Search job listings from employer career pages in ChatGPT or Claude, compare openings, and track applications.
+- [Jobs Every Hour](https://jobseveryhour.com/) - Open jobs in every field, read from employers' own career pages and rechecked around the clock, with pay when the employer lists it and no sign-up to search.
 
 ## AI-Powered Job Matching
 
