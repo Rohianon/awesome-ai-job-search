@@ -195,6 +195,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 
 - [Reactive Resume](https://github.com/AmruthPillworkaround/Reactive-Resume) - Free, open-source resume builder with real-time editing.
 - [JobSwipe](https://github.com/Rohianon/jobswipe) - AI-powered job search automation with swipe UI, multi-LLM scoring, and auto-apply.
+- [Jobiee](https://github.com/Parswanadh/Jobiee) - Zero-keys CLI that ranks Bangalore jobs and tailors resumes offline without API keys.
 - [JobSpy](https://github.com/Bunsly/JobSpy) - Python scraper for Indeed, LinkedIn, Glassdoor, and ZipRecruiter.
 - [LinkedRW](https://github.com/AymericCD/linkedrw) - Generate resume and personal website from your LinkedIn profile.
 - [Metis](https://github.com/chenlomis/metis) - Open-source CLI that scores job alerts against your profile with Claude, emails a ranked digest, tracks applications, and keeps local scoring traces for debugging.
