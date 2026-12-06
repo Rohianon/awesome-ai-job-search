@@ -212,6 +212,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [The 2-Hour Job Search](https://2hourjobsearch.com/) - Systematic approach to job searching using technology.
 - [Designing Your Life](https://designingyour.life/) - Apply design thinking to career planning and job search.
 - [System Design Interview](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF) - Alex Xu's system design interview prep.
+- [Facts-first AI interview practice](https://prepplease.com/guides/ai-interview-preparation-without-sounding-scripted/) - A free guide and worksheet for rehearsing a behavioral answer and checking AI-suggested details against your own experience.
 
 ## Communities
 
