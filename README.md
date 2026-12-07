@@ -203,7 +203,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [Auto Jobs Applier](https://github.com/feder-cr/Auto_Jobs_Applier_AIHawk) - AI-powered bot to auto-apply to LinkedIn jobs.
 - [OpenResume](https://github.com/xitanggg/open-resume) - Open-source resume builder with real-time preview and ATS-friendly output.
 - [resume-claim-guard](https://github.com/korey2028-prog/resume-claim-guard) - Open-source agent skill that tailors a resume to a JD using only experience the candidate has confirmed.
-- [ApplyMentor](https://github.com/fangnster/applymentor) - Track applications, tailor resumes and practise interviews in English or Chinese on your computer, with optional AI reviews using your own model.
+- [ApplyMentor](https://github.com/fangnster/applymentor) - Find jobs, tailor resumes, track applications and practice interviews locally. No resume upload required. Optional AI.
 
 ## Books & Guides
 
