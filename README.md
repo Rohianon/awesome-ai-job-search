@@ -149,6 +149,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [Shield Analytics](https://shieldapp.ai/) - LinkedIn analytics dashboard to track content performance and growth.
 - [AuthoredUp](https://authoredup.com/) - LinkedIn post editor with formatting, drafts, and analytics.
 - [Crystal](https://www.crystalknows.com/) - AI personality insights for LinkedIn profiles — tailor your outreach style.
+- [Engineering Profile Strength](https://www.engineeringleaders.io/engineering-profile-strength/) - Shows software engineers how their LinkedIn and GitHub footprint reads to recruiters and AI screening, and gives a fix plan.
 
 ## Portfolio & Personal Branding
 
