@@ -36,6 +36,10 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [Novoresume](https://novoresume.com/) - Resume builder with content optimizer and built-in ATS checker.
 - [Enhancv](https://enhancv.com/) - AI-powered resume builder focusing on showcasing achievements and impact.
 - [JobEmerge](https://www.jobemerge.work) - AI career workspace with a free tier for resume building, job-fit analysis, text-based interview practice, and application tracking.
+- [Folium](https://foliumcv.com/) - Free resume builder in 23 languages with PDF and Word download without an account, and AI tailoring to a job posting with a free account.
+- [Programmable Careers](https://programmable.careers/) - Tailors a résumé, cover letter, and screening answers to each job using only your own profile, flags any number or claim it can't trace to it, and is free with your own Anthropic API key.
+- [CareerBldr](https://careerbldr.com) - AI resume builder that tailors your resume to a job post, checks ATS fit and writes matching cover letters.
+- [SmartJobTools](https://smartjobtools.blogspot.com/) - Free resume builder, ATS resume analyzer and AI cover letter generator with no sign-up, including an Arabic right-to-left resume mode.
 
 ## ATS Optimization
 
@@ -48,6 +52,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [JobAny](https://jobany.work/) - Checks a resume against one job post, shows exactly what the ATS and recruiter will miss, and fixes it with a built-in editor; a Chrome extension agent fills out the application for you to review and send.
 - [Careerflow Resume Scanner](https://www.careerflow.ai/) - Free ATS scanner with keyword matching and formatting checks.
 - [JDMatcher](https://resumejdmatcher.com/) - Paste a job description and resume to get an instant ATS match score and AI-tailored rewrite, no signup required for the score.
+- [ResumeMetric](https://resumemetric.com/) - Client-side ATS resume scanner and job-description keyword matcher that parses PDF/DOCX files locally in the browser with zero server uploads, alongside 25 ATS-friendly templates and 16 career calculators. Free, no account required.
 - [CheckATS](https://checkats.app/) - Preview how an ATS may extract your resume text, flag parsing and formatting issues, and compare keywords with a job description.
 
 ## AI Cover Letter Generators
@@ -56,9 +61,11 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [CoverDoc.ai](https://coverdoc.ai/) - AI cover letter generator that customizes to each application.
 - [Cover Letter AI](https://coverletterai.app/) - GPT-powered cover letters based on your resume and target job.
 - [Grammarly](https://www.grammarly.com/) - AI writing assistant that helps polish cover letters and emails.
+- [EuroJobs.ai](https://eurojobs.ai/) - Tailors your CV and cover letter to a specific IT job in Europe and removes any sentence your original CV does not support.
 
 ## Job Aggregators & Search Engines
 
+- [EuroJobs.ai](https://eurojobs.ai/) - 28,000+ IT jobs across Europe aggregated hourly from 21,000 employers' own career pages. Filters for country, remote, visa sponsorship and English-speaking teams. Free AI CV and cover-letter tailoring included.
 - [caio.pro](https://caio.pro/jobs.html) - Browse AI and data leadership roles, including Head of AI and Chief AI Officer positions.
 - [LinkedIn Jobs](https://www.linkedin.com/jobs/) - The largest professional job board with AI-powered recommendations.
 - [Indeed](https://www.indeed.com/) - World's largest job aggregator with resume matching.
@@ -73,6 +80,8 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [Hacker News: Who's Hiring](https://hnhiring.com/) - Monthly HN hiring threads aggregated and searchable.
 - [BuiltIn](https://builtin.com/) - Tech job board with company culture profiles for major US tech hubs.
 - [HeyRole](https://heyrole.ai/) - Remote job board with location and role filters, an AI job-search assistant, and links to original postings.
+- [Jobs by FoundRole](https://www.foundrole.com/ai-search-mcp) - Search job listings from employer career pages in ChatGPT or Claude, compare openings, and track applications.
+- [Jobs Every Hour](https://jobseveryhour.com/) - Open jobs in every field, read from employers' own career pages and rechecked around the clock, with pay when the employer lists it and no sign-up to search.
 
 ## AI-Powered Job Matching
 
@@ -84,6 +93,8 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [Wonsulting](https://www.wonsulting.com/) - AI career tools including resume building, networking, and job matching.
 - [Crossover](https://www.crossover.com/) - AI-matched remote jobs with standardized skill assessments.
 - [CareJobs.Now](https://carejobs.now/) - Free AI job search for US healthcare workers that matches plain-language job descriptions to 170,000+ hospital and clinic jobs with posted pay.
+- [Elk Jobs](https://elkjobs.com/) - US job search that lists openings from employers' own career pages and scores your resume's fit for each one, with a free tier.
+- [CareerBoom](https://careerboom.ai/) - All-in-one AI job search workspace combining job matching with fit scoring, ATS resume & cover letter tailoring, application tracking, dedicated job inbox, and auto-apply.
 
 ## Auto-Apply Tools
 
@@ -98,6 +109,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [NeverApply](https://neverapply.co/) - AI job-search agent that matches you to roles, tailors your resume for each one, and auto-applies, with a free plan available.
 
 - [Autojob](https://autojob.org/) - Job board with 20,000+ jobs and an auto-apply feature.
+- [Oaki AI](https://www.oaki.io/?utm_source=awesome-ai-job-search&utm_medium=github) - Finds jobs on company career sites that fit your resume, tailors the resume and form answers for each one, and applies for you on its higher paid plans.
 
 ## Interview Preparation
 
@@ -119,6 +131,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [Google Interview Warmup](https://grow.google/certificates/interview-warmup/) - Free AI-powered interview practice by Google.
 - [Huru](https://www.huru.ai/) - AI interview coach with 1000+ industry-specific questions.
 - [speaking.app](https://speaking.app/) - AI interview and speech practice with feedback on pacing, filler words, structure, and clarity.
+- [Aethel](https://aethel.pro/practice) - Free AI interview practice with no account, in English and Spanish, where each answer gets a written check.
 
 ## Salary & Compensation
 
@@ -163,6 +176,8 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [Lever Postings API](https://hire.lever.co/developer/documentation) - Pull job listings from companies using Lever ATS.
 - [The Muse API](https://www.themuse.com/developers/api/v2) - Job listings with company profiles and office photos.
 - [Arbeitnow API](https://arbeitnow.com/api) - Free job board API with remote and international listings.
+- [Google Jobs Scraper (Apify)](https://apify.com/johnvc/Google-Jobs-Scraper) - Pay-per-result API that returns Google Jobs listings as JSON, with title, company, location, salary and apply links, for any search query and country.
+- [LinkedIn Jobs API (Apify)](https://apify.com/johnvc/linkedin-jobs-api) - Pay-per-result API that returns public LinkedIn job listings as JSON, with title, company, location, salary, description and apply links, searchable by keyword, location, seniority and job type.
 
 ## Browser Extensions
 
@@ -172,7 +187,8 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [LinkedIn Job Search Assistant](https://chrome.google.com/webstore) - Various extensions for enhancing LinkedIn job search.
 - [Glassdoor Enhancement Suite](https://chrome.google.com/webstore) - Extensions that add salary and review data to job listings.
 - [OffLadder CV](https://chromewebstore.google.com/detail/gldilkfnnfkjohfianhhiekbllomfpmk) - Chrome side panel that checks a job post against your CV, tailors the CV and cover letter to it, and fills the application form for you to review and submit.
-
+- [SBMark (MARK This Job)](https://sbmark.app/) - Checks LinkedIn and Indeed job postings against your resume and shows where your experience matches and where you have gaps before you apply.
+- [LiveJobHunter](https://livejobhunter.com/job-application-autofill-extension/) - Chrome extension that fills job applications from your saved profile and resume, drafts required open questions with AI, and leaves Submit to you.
 
 ## Tracking & Organization
 - [Keel](https://github.com/KeelDev-tech/keel) - Open-core, self-hosted job-application autopilot that refuses to lie — automates discovery, tracking, and materials with a human gate on every application.
@@ -195,6 +211,8 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [Auto Jobs Applier](https://github.com/feder-cr/Auto_Jobs_Applier_AIHawk) - AI-powered bot to auto-apply to LinkedIn jobs.
 - [OpenResume](https://github.com/xitanggg/open-resume) - Open-source resume builder with real-time preview and ATS-friendly output.
 - [resume-claim-guard](https://github.com/korey2028-prog/resume-claim-guard) - Open-source agent skill that tailors a resume to a JD using only experience the candidate has confirmed.
+- [ApplyMentor](https://github.com/fangnster/applymentor) - Open-source app for finding jobs, tailoring resumes, tracking applications and practicing interviews locally, with optional AI and no resume upload.
+- [Jobiee](https://github.com/Parswanadh/Jobiee) - Python CLI that ranks Bangalore job listings and tailors resumes offline, with no API keys needed.
 
 ## Books & Guides
 
