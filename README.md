@@ -200,6 +200,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [Notion Job Search Templates](https://www.notion.so/templates/category/job-search) - Pre-built Notion templates for managing your job search.
 - [Google Sheets Job Tracker](https://docs.google.com/spreadsheets/) - Simple and free — many community templates available.
 - [Trello Job Search Board](https://trello.com/templates/personal/job-search-board) - Kanban-style job tracking with Trello.
+- [Hireex](https://hireex.ai/) - Track applications on your own computer and optionally compare job postings with your profile using a local model.
 
 ## Open Source Job Tools
 
