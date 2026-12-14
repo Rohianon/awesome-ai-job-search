@@ -54,6 +54,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [JDMatcher](https://resumejdmatcher.com/) - Paste a job description and resume to get an instant ATS match score and AI-tailored rewrite, no signup required for the score.
 - [ResumeMetric](https://resumemetric.com/) - Client-side ATS resume scanner and job-description keyword matcher that parses PDF/DOCX files locally in the browser with zero server uploads, alongside 25 ATS-friendly templates and 16 career calculators. Free, no account required.
 - [CheckATS](https://checkats.app/) - Preview how an ATS may extract your resume text, flag parsing and formatting issues, and compare keywords with a job description.
+- [Programmable Careers Résumé Keyword Checker](https://programmable.careers/tools/resume-keyword-checker) - Paste a job posting and your résumé to see which of the posting's skills and phrases your résumé already uses and which are missing, free with no sign-up and run entirely in your browser.
 
 ## AI Cover Letter Generators
 
