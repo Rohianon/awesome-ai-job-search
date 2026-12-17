@@ -133,6 +133,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [speaking.app](https://speaking.app/) - AI interview and speech practice with feedback on pacing, filler words, structure, and clarity.
 - [Aethel](https://aethel.pro/practice) - Free AI interview practice with no account, in English and Spanish, where each answer gets a written check.
 - [OneWayPrep](https://onewayprep.app/) - Private timed practice for one-way video interviews with local recording and free transcript-based feedback.
+- [LastRound AI Mock Interview](https://www.lastroundai.com/tools/ai-mock-interview) - Free, no-signup practice with three interview questions, a score, and feedback.
 
 ## Salary & Compensation
 
