@@ -118,6 +118,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [NeetCode](https://neetcode.io/) - Curated roadmap of LeetCode problems organized by pattern.
 - [AlgoExpert](https://www.algoexpert.io/) - 160 hand-picked coding interview questions with video explanations.
 - [Interviewing.io](https://interviewing.io/) - Anonymous mock interviews with engineers from top companies.
+- [Invisipilot](https://invisipilot.com/) - Real-time AI interview assistant that suggests answers grounded in your resume and job description.
 - [Pramp](https://www.pramp.com/) - Free peer-to-peer mock interviews for coding, system design, and behavioral.
 - [StrataScratch](https://www.stratascratch.com/) - Real interview questions from FAANG and top companies for data roles.
 - [Exponent](https://www.tryexponent.com/) - Product management, engineering, and data science interview prep.
