@@ -45,6 +45,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 
 - [Resume Roaster](https://resume.roastlabai.com/) - Free AI resume critic that gives instant, brutally honest feedback on ATS keyword gaps, weak bullet points, and what a recruiter would actually flag. No account needed for the first roast.
 - [Jobscan](https://www.jobscan.co/) - Compare your resume against job descriptions and get an ATS match score.
+- [One Platform](https://oneplatformcareers.com/tools/ats-checker) - Check a resume against a job description in the browser without signing up and see which keywords are missing.
 - [Resume Worded](https://resumeworded.com/) - AI-powered resume and LinkedIn review with line-by-line feedback.
 - [ResumeAI](https://withresumeai.com/) - Free ATS checker plus an open State of ATS 2026 dataset covering 738 employers (704 portal-verified).
 - [SkillSyncer](https://skillsyncer.com/) - Match your resume keywords against job descriptions to beat ATS filters.
