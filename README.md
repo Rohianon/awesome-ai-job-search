@@ -82,6 +82,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [HeyRole](https://heyrole.ai/) - Remote job board with location and role filters, an AI job-search assistant, and links to original postings.
 - [Jobs by FoundRole](https://www.foundrole.com/ai-search-mcp) - Search job listings from employer career pages in ChatGPT or Claude, compare openings, and track applications.
 - [Jobs Every Hour](https://jobseveryhour.com/) - Open jobs in every field, read from employers' own career pages and rechecked around the clock, with pay when the employer lists it and no sign-up to search.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## AI-Powered Job Matching
 
