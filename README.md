@@ -216,6 +216,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [resume-claim-guard](https://github.com/korey2028-prog/resume-claim-guard) - Open-source agent skill that tailors a resume to a JD using only experience the candidate has confirmed.
 - [ApplyMentor](https://github.com/fangnster/applymentor) - Open-source app for finding jobs, tailoring resumes, tracking applications and practicing interviews locally, with optional AI and no resume upload.
 - [Jobiee](https://github.com/Parswanadh/Jobiee) - Python CLI that ranks Bangalore job listings and tailors resumes offline, with no API keys needed.
+- [Career Centre](https://github.com/HopLittleBunny/career-centre) - Checks a CV against job requirements and uses the same experience for mock interviews in ChatGPT or Claude.
 
 ## Books & Guides
 
