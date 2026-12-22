@@ -40,6 +40,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [Programmable Careers](https://programmable.careers/) - Tailors a résumé, cover letter, and screening answers to each job using only your own profile, flags any number or claim it can't trace to it, and is free with your own Anthropic API key.
 - [CareerBldr](https://careerbldr.com) - AI resume builder that tailors your resume to a job post, checks ATS fit and writes matching cover letters.
 - [SmartJobTools](https://smartjobtools.blogspot.com/) - Free resume builder, ATS resume analyzer and AI cover letter generator with no sign-up, including an Arabic right-to-left resume mode.
+- [KI-Lebenslauf](https://ki-lebenslauf.de/) - German-language AI cover letter and resume builder that writes both for a specific job posting, takes every statement from your own CV, and is free for the first application, then one-time payment with no subscription.
 
 ## ATS Optimization
 
