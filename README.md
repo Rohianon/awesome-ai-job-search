@@ -110,6 +110,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 
 - [Autojob](https://autojob.org/) - Job board with 20,000+ jobs and an auto-apply feature.
 - [Oaki AI](https://www.oaki.io/?utm_source=awesome-ai-job-search&utm_medium=github) - Finds jobs on company career sites that fit your resume, tailors the resume and form answers for each one, and applies for you on its higher paid plans.
+- [GetMattered](https://getmattered.com/) - Tailors your resume for each job, applies on the employer's own hiring system and tracks the reply, with sending on paid plans and a free plan for job matching and resume checks.
 
 ## Interview Preparation
 
