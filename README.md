@@ -126,6 +126,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 ## AI Mock Interview Tools
 
 - [Final Round AI](https://www.finalroundai.com/) - AI-powered mock interviews with real-time feedback and company-specific prep.
+- [InterviewWin](https://www.interviewwin.live/) - Practise mock interviews in pairs with a printable question set, a free peer scorecard and optional AI prompts based on your resume.
 - [InterviewBuddy](https://interviewbuddy.net/) - AI and expert-led mock interviews with performance analytics.
 - [Yoodli](https://yoodli.ai/) - AI speech coach that analyzes filler words, pacing, and clarity.
 - [Google Interview Warmup](https://grow.google/certificates/interview-warmup/) - Free AI-powered interview practice by Google.
