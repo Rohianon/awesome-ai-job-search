@@ -168,6 +168,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [Intros AI](https://intros.ai/) - AI-powered networking platform for warm introductions.
 - [Hunter.io](https://hunter.io/) - Find professional email addresses for outreach and networking.
 - [Apollo.io](https://www.apollo.io/) - Sales intelligence platform useful for finding hiring managers and recruiters.
+- [DearHiringManager.io](https://dearhiringmanager.io) - Finds the hiring manager behind a job posting and returns their name, verified email and LinkedIn, built for job seekers.
 
 ## Job Search APIs
 
