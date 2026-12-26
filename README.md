@@ -98,6 +98,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 
 ## Auto-Apply Tools
 
+- [Backdoor AI](https://backdoorai.app/) – AI job agent that finds matching startups and emails founders from the job seeker's email after approval.
 - [LazyApply](https://lazyapply.com/) - Automates job applications on LinkedIn, Indeed, and Glassdoor.
 - [Jobloo](https://jobloo.co) - An AI-powered job application platform that creates tailored resumes and cover letters for each job description and automates applications.
 - [Sonara](https://sonara.ai/) - AI agent that finds and auto-applies to relevant jobs while you sleep.
