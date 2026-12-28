@@ -161,6 +161,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [Peerlist](https://peerlist.io/) - Professional network for builders with verified work and project showcases.
 - [Bento](https://bento.me/) - Link-in-bio page for professionals with clean, customizable design.
 - [Contra](https://contra.com/) - Portfolio and freelance platform for independent professionals.
+- [Lapel](https://lapelshot.com/) - AI headshot from one selfie for LinkedIn and CV photos, with a free watermarked first headshot and a free LinkedIn banner maker.
 
 ## Networking & Outreach
 
