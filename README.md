@@ -95,6 +95,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [CareJobs.Now](https://carejobs.now/) - Free AI job search for US healthcare workers that matches plain-language job descriptions to 170,000+ hospital and clinic jobs with posted pay.
 - [Elk Jobs](https://elkjobs.com/) - US job search that lists openings from employers' own career pages and scores your resume's fit for each one, with a free tier.
 - [CareerBoom](https://careerboom.ai/) - All-in-one AI job search workspace combining job matching with fit scoring, ATS resume & cover letter tailoring, application tracking, dedicated job inbox, and auto-apply.
+- [Frontrunner Jobs](https://jobsfrontrunner.com/) - AI job search agent that finds roles you are likely to get hired for, then contacts the hiring manager and recruiter from your own LinkedIn and email.
 
 ## Auto-Apply Tools
 
