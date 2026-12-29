@@ -205,6 +205,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 ## Open Source Job Tools
 
 - [Reactive Resume](https://github.com/AmruthPillworkaround/Reactive-Resume) - Free, open-source resume builder with real-time editing.
+- [JobHunt](https://github.com/parthmax2/JobHunt) - Open-source assistant for Claude Code and Codex that finds AI jobs, drafts outreach, tailors resumes and helps fill application forms, with user approval before anything is sent.
 - [JobSwipe](https://github.com/Rohianon/jobswipe) - AI-powered job search automation with swipe UI, multi-LLM scoring, and auto-apply.
 - [JobSpy](https://github.com/Bunsly/JobSpy) - Python scraper for Indeed, LinkedIn, Glassdoor, and ZipRecruiter.
 - [LinkedRW](https://github.com/AymericCD/linkedrw) - Generate resume and personal website from your LinkedIn profile.
