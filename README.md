@@ -180,6 +180,7 @@ The job market is evolving fast — AI tools can now write your resume, optimize
 - [Arbeitnow API](https://arbeitnow.com/api) - Free job board API with remote and international listings.
 - [Google Jobs Scraper (Apify)](https://apify.com/johnvc/Google-Jobs-Scraper) - Pay-per-result API that returns Google Jobs listings as JSON, with title, company, location, salary and apply links, for any search query and country.
 - [LinkedIn Jobs API (Apify)](https://apify.com/johnvc/linkedin-jobs-api) - Pay-per-result API that returns public LinkedIn job listings as JSON, with title, company, location, salary, description and apply links, searchable by keyword, location, seniority and job type.
+- [FreshRemoteRoles API](https://freshremoteroles.com/developers/api) - Jobs checked for fully remote work, directly from company career pages.
 
 ## Browser Extensions
 
